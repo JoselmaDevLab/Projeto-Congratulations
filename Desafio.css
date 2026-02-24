@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /*Ele muda a forma como o tamanho (width e height) do elemento é calculado. Com o box-sizing: border-box;, o tamanho total do elemento inclui o conteúdo, o padding e a borda. Isso significa que, se você definir uma largura de 200px para um elemento e adicionar um padding de 20px e uma borda de 2px, o tamanho total do elemento ainda será 200px, em vez de aumentar para 244px (200px + 20px + 20px + 2px + 2px). Essa propriedade é útil para evitar problemas de layout e tornar o design mais previsível. */
+    font-family:  "Poppins", sans-serif;
+}
+
+.img-logo {
+    width: 595.18px;
+    height: 500px;
+    margin-left: 121px;
+    margin-top: 163px;
+    display: inline-block; /*display: inline-block; é uma propriedade CSS que define o comportamento de um elemento como um bloco em linha. Isso significa que o elemento se comporta como um bloco, ocupando toda a largura disponível, mas também pode ser posicionado ao lado de outros elementos em linha, permitindo que eles fiquem na mesma linha. Essa propriedade é útil para criar layouts flexíveis e organizar o conteúdo de forma mais eficiente. */
+}
+
+header {
+    margin: 47px 0px 0px 42px;
+}
+
+.link-header {
+    font-weight: 400; /*define a espessura, peso ou "negrito" de uma fonte. Ela controla quão grossos ou finos os caracteres de um texto aparecem na tela, permitindo criar hierarquias visuais (como títulos mais grossos) e destacar informações importantes. */
+    font-size: 14px; /*define o tamanho da fonte, ou seja, a altura dos caracteres em um texto. O font-size é uma propriedade fundamental para controlar a legibilidade e a hierarquia visual do conteúdo, permitindo que os designers ajustem o tamanho do texto para diferentes propósitos, como títulos, parágrafos ou legendas. */
+    line-height: 21px; /*define a altura da linha de um texto, ou seja, a distância vertical entre as linhas de texto. Ela é expressa em unidades relativas (como porcentagem ou "em") ou em unidades absolutas (como pixels). O line-height é importante para melhorar a legibilidade do texto, garantindo que haja espaço suficiente entre as linhas para facilitar a leitura. */
+    color: #17233D; /*define a cor do texto usando um valor hexadecimal. O valor #989d9c representa uma cor cinza claro, onde os dois primeiros dígitos (98) correspondem à quantidade de vermelho, os dois dígitos seguintes (9d) correspondem à quantidade de verde e os dois últimos dígitos (9c) correspondem à quantidade de azul na cor. */
+    text-align: center;
+    letter-spacing: 0.875px; /*define o espaçamento entre as letras de um texto. O valor 0.875px indica que haverá um espaço adicional de 0.875 pixels entre cada letra, o que pode ajudar a melhorar a legibilidade e a estética do texto. */
+    cursor: pointer; /*define o tipo de cursor que será exibido quando o mouse passar sobre um elemento. O valor "pointer" indica que o cursor deve se transformar em uma mãozinha, indicando que o elemento é clicável, como um link ou um botão. */
+    margin-right: 32px; /*define a margem direita de um elemento, ou seja, o espaço entre o elemento e os elementos adjacentes à sua direita. O valor 32px indica que haverá um espaço de 32 pixels entre o elemento e os elementos à sua direita, o que pode ajudar a criar uma separação visual e melhorar a legibilidade do layout. */
+}
+
+.button-header {
+    width: 124px;
+    height: 51px;
+    background-color: #6fbf44;
+    color: #FFFFFF;
+    border: 1px solid #4cb538; /*define a borda de um elemento, especificando a largura, o estilo e a cor da borda. O valor 1px indica que a borda terá uma largura de 1 pixel, o valor solid indica que a borda será sólida (sem padrões ou estilos adicionais) e o valor #4cb538 define a cor da borda usando um valor hexadecimal, onde os dois primeiros dígitos (4c) correspondem à quantidade de vermelho, os dois dígitos seguintes (b5) correspondem à quantidade de verde e os dois últimos dígitos (38) correspondem à quantidade de azul na cor. */
+    border-radius: 6px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+section {
+    display: inline-block; /*display: inline-block; é uma propriedade CSS que define o comportamento de um elemento como um bloco em linha. Isso significa que o elemento se comporta como um bloco, ocupando toda a largura disponível, mas também pode ser posicionado ao lado de outros elementos em linha, permitindo que eles fiquem na mesma linha. Essa propriedade é útil para criar layouts flexíveis e organizar o conteúdo de forma mais eficiente. */
+    margin-left: 85px; /*é a margem esquerda da seção em relaçoa a imagem, ou seja, o espaço entre a borda esquerda da seção e a borda direita da imagem. O valor 85px indica que haverá um espaço de 85 pixels entre a seção e a imagem, o que pode ajudar a criar uma separação visual e melhorar a legibilidade do layout. */
+    width: 493px; /*define a largura da seção, ou seja, a medida horizontal do elemento. O valor 493px indica que a seção terá uma largura de 493 pixels, o que pode ajudar a controlar o layout e a organização do conteúdo dentro da seção. */
+}
+
+h1 {
+    font-weight: 700; /*define a espessura, peso ou "negrito" de uma fonte. Ela controla quão grossos ou finos os caracteres de um texto aparecem na tela, permitindo criar hierarquias visuais (como títulos mais grossos) e destacar informações importantes. */
+    line-height: 82px; /*define a altura da linha de um texto, ou seja, a distância vertical entre as linhas de texto. Ela é expressa em unidades relativas (como porcentagem ou "em") ou em unidades absolutas (como pixels). O line-height é importante para melhorar a legibilidade do texto, garantindo que haja espaço suficiente entre as linhas para facilitar a leitura. */
+    font-size: 62px;
+    letter-spacing: 0.596154px; /*define o espaçamento entre as letras de um texto. O valor 0.596154px indica que haverá um espaço adicional de 0.596154 pixels entre cada letra, o que pode ajudar a melhorar a legibilidade e a estética do texto. */
+    color: #161A49;
+}
+
+p {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 33px;
+    letter-spacing: 0.5px;
+    color: #4B505A;
+    width: 493px; /*define a largura do paragrafo*/
+    margin-top: 47px;
+    margin-bottom: 55px;
+}
+
+.link-main{       
+    font-size: 18px;
+    cursor: pointer;
+    font-weight: 500;
+    line-height: 27px;
+    letter-spacing: 1px;
+    color: #6FBF44;
+}
+
+/* Se no lugar do link eu tivesse colocado um button, para deixa-lo sem borda eu deveria colocar
+background transparente e border none */
+
